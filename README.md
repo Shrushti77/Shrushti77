@@ -1,98 +1,106 @@
 <div align="center">
 
-# Hey, I'm Shrushti! 👋
+# SHRUSHTI CHAVAN
 
-### I turn ideas into useful software — with a little AI magic along the way.
+### I build things that make complicated problems feel simpler.
 
-**CSE (Data Science) · Class of 2027 · India**
+**Software Development · Generative AI · Machine Learning**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Shrushti77-181717?style=for-the-badge&logo=github)](https://github.com/Shrushti77)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/shrushti-chavan-1b0729336)
-[![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chavanshrushti41@gmail.com)
+CSE (Data Science) · Class of 2027
+
+[LinkedIn](https://linkedin.com/in/shrushti-chavan-1b0729336)　·　[Email](mailto:chavanshrushti41@gmail.com)　·　[GitHub](https://github.com/Shrushti77)
 
 </div>
 
 ---
 
-## ✨ What I'm into
+### A little about how I think
 
-I'm curious about the space where **software engineering meets intelligent systems**. I enjoy building things that solve a real problem — whether that's making research papers easier to explore, spotting suspicious transactions, or turning data into useful insights.
+I’m drawn to the moment when an interesting idea becomes something people can actually use. Sometimes that means making a research PDF searchable beyond its text. Sometimes it means teaching a model to recognise suspicious transaction patterns. And sometimes it means building the complete product around the model — the API, the interface, and the details that make it work.
 
-Currently exploring **SDE, Generative AI and AI/ML** — and always learning by building.
+I’m a computer science student who likes to understand the *why* behind a system, not just make the demo run. My current interests sit at the intersection of software engineering, intelligent applications and thoughtful product building.
 
-## 🚀 Things I've been building
+---
+
+## Selected work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📚 DocuLens
-**Ask your documents better questions.**
+### 01 / DocuLens
+**Give your documents a second voice.**
 
-A multimodal PDF research assistant that brings together semantic and keyword search to help explore documents — including tables and charts.
+Research PDFs can hold more than plain text. DocuLens brings together document parsing, visual understanding and hybrid retrieval to make information across pages, tables and charts easier to explore.
 
-**Python · FastAPI · FAISS · BM25 · RAG**
+**RAG · FAISS · BM25 · FastAPI · React**
 
-[Explore DocuLens →](https://github.com/Shrushti77/DocuLens)
+[OPEN PROJECT ↗](https://github.com/Shrushti77/DocuLens)
 
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ FraudShield
-**A closer look at suspicious transactions.**
+### 02 / FraudShield
+**Look beyond the transaction amount.**
 
-An ML-powered fraud-risk detection app using XGBoost, served through FastAPI with an interface to submit transactions and inspect predictions.
+A machine-learning fraud detection application built around XGBoost. It turns transaction features into a risk prediction and makes that workflow accessible through a FastAPI service and dashboard.
 
-**Python · XGBoost · FastAPI**
+**Python · XGBoost · Feature Engineering · FastAPI**
 
-[Explore FraudShield →](https://github.com/Shrushti77/FraudShield)
+[OPEN PROJECT ↗](https://github.com/Shrushti77/FraudShield)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ EV Adoption Forecasting
-**Finding patterns in the shift to electric.**
+### 03 / EV Adoption Forecasting
+**Turning regional data into a forward view.**
 
-A forecasting project exploring EV adoption across Washington State counties, with an interactive dashboard to compare regional trends.
+A forecasting project exploring EV adoption growth across Washington State counties, with an interactive dashboard for comparing regional trends.
 
-**Python · Pandas · Scikit-learn · Streamlit**
+**Pandas · NumPy · Scikit-learn · Streamlit**
 
-[Explore project →](https://github.com/Shrushti77/EV_Charging_Pred)
+[OPEN PROJECT ↗](https://github.com/Shrushti77/EV_Charging_Pred)
 
 </td>
 <td width="50%" valign="top">
 
-### 🔐 Offline UPI Transaction System
-**Payments, even without the usual connection.**
+### 04 / Offline UPI Transaction System
+**Designing for the moment the network disappears.**
 
 A simulated offline payment system exploring secure transaction exchange and settlement in a mesh environment.
 
 **Java · Spring Boot**
 
-[Explore project →](https://github.com/Shrushti77/Offline-UPI-Transaction-System)
+[OPEN PROJECT ↗](https://github.com/Shrushti77/Offline-UPI-Transaction-System)
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><strong>🧪 More experiments and builds</strong></summary>
+<summary><strong>More in the workshop — other projects and experiments</strong></summary>
 
-- **HireReady** — an interview preparation platform that uses a resume and job description to generate questions, identify skill gaps and create a preparation roadmap.  
-  React · Node.js · Express · MongoDB · Gemini API
+**HireReady**  
+An interview preparation platform that uses a resume and job description to generate questions, identify skill gaps and create a preparation roadmap.  
+React · Node.js · Express · MongoDB · Gemini API
 
-- **Drug Repurposing AI for Emerging Diseases** — an in-progress multi-agent, RAG-based decision-support project exploring potential drug repurposing candidates with evidence from biomedical sources.  
-  Python · Streamlit · Gemini API · Multi-Agent Systems · RAG
+**Drug Repurposing AI for Emerging Diseases**  
+An in-progress multi-agent, RAG-based decision-support project exploring potential drug repurposing candidates using evidence from biomedical sources.  
+Python · Streamlit · Gemini API · Multi-Agent Systems · RAG
 
-- **Agentic Career Counsellor** — [View repository](https://github.com/Shrushti77/Agentic_career_consellor)
+**[Agentic Career Counsellor](https://github.com/Shrushti77/Agentic_career_consellor)**  
+An AI-assisted career guidance project.
 
-- **Learnmate AI** — [View repository](https://github.com/Shrushti77/Learnmate_AI_Project)
+**[Learnmate AI](https://github.com/Shrushti77/Learnmate_AI_Project)**  
+An AI-focused learning project.
 
 </details>
 
-## 🧰 My toolbox
+---
+
+## The tools I reach for
 
 <div align="center">
 
@@ -112,24 +120,31 @@ A simulated offline payment system exploring secure transaction exchange and set
 
 </div>
 
-## 🌱 A little about my journey
+## A few chapters so far
 
-- 🎓 Studying Computer Science & Engineering (Data Science), graduating in 2027.
-- 🤖 Worked on an assistive computer-vision project during the Infosys Springboard Virtual Internship.
-- 🌍 Explored EV adoption forecasting through the Edunet Foundation × AICTE Skills4Future × Shell India internship.
-- 🏅 EY Techathon — qualified Round 1 in a national-level competition.
-- 📜 Oracle Cloud Infrastructure Data Science Professional · Google Data Analytics Professional Certificate.
+**Computer vision, with a human purpose**  
+During the Infosys Springboard Virtual Internship, I worked on Echo Safe — an assistive tool designed to detect pedestrians, vehicles, traffic lights and zebra crossings, paired with voice guidance. The work brought together a custom YOLOv8 model, Python, Streamlit, speech tools and a React interface.
 
-## 🤝 What’s next?
+**Data with a real-world question**  
+Through the Edunet Foundation × AICTE Skills4Future × Shell India internship, I built an EV adoption forecasting model for Washington State counties and an interactive dashboard to compare regional trends.
 
-I'm looking for opportunities to contribute, learn from other builders and work on meaningful products — especially in **Software Development and AI/ML**.
+**A few milestones**  
+Oracle Cloud Infrastructure Data Science Professional · Google Data Analytics Professional Certificate · EY Techathon Round 1 qualifier (national-level competition with 183,253+ teams).
 
-If something here interests you, I'd love to connect!
+---
+
+## What I'm exploring now
+
+Building stronger foundations in data structures, algorithms and core computer science while going deeper into backend engineering, Generative AI and practical machine learning.
+
+I'm open to **SDE and AI/ML internship opportunities** where I can take ownership, contribute thoughtfully and keep raising the quality of what I build.
 
 <div align="center">
 
-### Thanks for stopping by ✨
+### Curious minds make good things.
 
-*Build. Learn. Improve. Repeat.*
+**If you've made it this far, have a look at the projects. The code tells the rest of the story.**
+
+[LET'S CONNECT](mailto:chavanshrushti41@gmail.com)
 
 </div>
