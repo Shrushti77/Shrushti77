@@ -1,12 +1,6 @@
 <div align="center">
 
-# SHRUSHTI CHAVAN
-
-### I build things that make complicated problems feel simpler.
-
-**Software Development · Generative AI · Machine Learning**
-
-CSE (Data Science) · Class of 2027
+<img src="https://raw.githubusercontent.com/Shrushti77/Shrushti77/main/assets/profile-banner.svg" alt="Shrushti Chavan — Software, AI and building" width="100%"/>
 
 [LinkedIn](https://linkedin.com/in/shrushti-chavan-1b0729336)　·　[Email](mailto:chavanshrushti41@gmail.com)　·　[GitHub](https://github.com/Shrushti77)
 
@@ -33,6 +27,8 @@ I’m a computer science student who likes to understand the *why* behind a syst
 
 Research PDFs can hold more than plain text. DocuLens brings together document parsing, visual understanding and hybrid retrieval to make information across pages, tables and charts easier to explore.
 
+<img src="https://raw.githubusercontent.com/Shrushti77/DocuLens/main/docs/screenshots/09-workspace-ready-1440.png" alt="DocuLens workspace" width="100%"/>
+
 **RAG · FAISS · BM25 · FastAPI · React**
 
 [OPEN PROJECT ↗](https://github.com/Shrushti77/DocuLens)
@@ -44,6 +40,8 @@ Research PDFs can hold more than plain text. DocuLens brings together document p
 **Look beyond the transaction amount.**
 
 A machine-learning fraud detection application built around XGBoost. It turns transaction features into a risk prediction and makes that workflow accessible through a FastAPI service and dashboard.
+
+<img src="https://raw.githubusercontent.com/Shrushti77/FraudShield/main/docs/screenshots/dashboard.png" alt="FraudShield dashboard" width="100%"/>
 
 **Python · XGBoost · Feature Engineering · FastAPI**
 
