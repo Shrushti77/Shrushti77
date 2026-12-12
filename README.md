@@ -1,77 +1,135 @@
-# Hi, I'm Shrushti Chavan 👋
+<div align="center">
 
-**Computer Science & Engineering (Data Science) undergraduate | Class of 2027**  
-Interested in **Software Development Engineering (SDE), Generative AI and AI/ML**.
+# Hey, I'm Shrushti! 👋
 
-I build AI-powered applications and data-driven solutions, with hands-on experience in Python, LLMs, retrieval-augmented generation (RAG), machine learning, APIs and full-stack interfaces. I enjoy taking ideas from model workflows to usable applications.
+### I turn ideas into useful software — with a little AI magic along the way.
 
-## Technical skills
+**CSE (Data Science) · Class of 2027 · India**
 
-- **Languages:** Python, JavaScript, SQL
-- **Generative AI:** LLMs, RAG, prompt engineering, multi-agent systems, LangChain, LLM integration
-- **AI/ML:** Machine learning, computer vision, XGBoost, feature engineering, model evaluation
-- **Libraries:** NumPy, Pandas, Scikit-learn, PyTorch, Hugging Face
-- **Backend & APIs:** FastAPI, Node.js, Express.js, REST APIs
-- **Frontend:** React.js, Streamlit, Tailwind CSS, HTML5, CSS3
-- **Databases:** MongoDB, MySQL
-- **Tools:** Git, GitHub, Cursor, VS Code, Jupyter Notebook, Google Colab
+[![GitHub](https://img.shields.io/badge/GitHub-Shrushti77-181717?style=for-the-badge&logo=github)](https://github.com/Shrushti77)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/shrushti-chavan-1b0729336)
+[![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chavanshrushti41@gmail.com)
 
-## Selected projects
-
-### [DocuLens — Research Document Assistant](https://github.com/Shrushti77/DocuLens)
-**Python · FastAPI · FAISS · BM25 · LLMs · RAG**
-
-A multimodal document intelligence application for asking questions about research PDFs, including content with tables and charts. Combines keyword retrieval (BM25) with FAISS vector search to improve relevant context retrieval, with fallback and rate-limit handling for more reliable document processing.
-
-### [FraudShield — Fraud Detection System](https://github.com/Shrushti77/FraudShield)
-**Python · XGBoost · FastAPI**
-
-A transaction fraud-risk detection application using an XGBoost model trained on a large financial transaction dataset. The application exposes predictions through a FastAPI service and provides a simple interface to submit transactions and review results.
-
-### [EV Adoption Forecasting](https://github.com/Shrushti77/EV_Charging_Pred)
-**Python · Pandas · NumPy · Streamlit · Machine Learning**
-
-Built a forecasting model to estimate EV adoption growth for Washington State counties over a three-year period. Includes an interactive Streamlit dashboard to explore and compare trends across regions.
-
-### HireReady — Interview Preparation Platform
-**React · Node.js · Express · MongoDB · Gemini API**
-
-A web application that uses a resume and job description to generate technical and behavioral interview questions, identify skill gaps and create a preparation roadmap. Includes authentication, PDF upload, saved reports and job-tailored resume export.
-
-### Drug Repurposing AI for Emerging Diseases
-**Python · Streamlit · Gemini API · Multi-Agent Systems · RAG**
-
-An in-progress, symptom-first decision-support project that maps disease symptoms to biological pathways and shortlists approved drugs as repurposing candidates. Designed around a six-agent workflow and retrieval from PubMed, OpenFDA and ClinicalTrials.gov, with source citations.
-
-### [Offline UPI Transaction System](https://github.com/Shrushti77/Offline-UPI-Transaction-System)
-**Java · Spring Boot**
-
-An offline payment-system prototype exploring secure transaction exchange and settlement in a simulated mesh environment.
-
-## Internship experience
-
-- **AI Intern — Infosys Springboard Virtual Internship 6.0 (B1)**  
-  Built *Echo Safe*, an assistive tool for visually impaired users that detects pedestrians, vehicles, traffic lights and zebra crossings, with voice guidance. Worked with a custom YOLOv8 model, Python, Streamlit, Hugging Face VITS, Web Speech API, React and Tailwind CSS.
-
-- **AI & Data Analytics Intern (Green Skills) — Edunet Foundation × AICTE Skills4Future × Shell India**  
-  Built an EV adoption forecasting model for Washington State counties and developed a Streamlit dashboard to compare regional trends.
-
-## Certifications & achievement
-
-- Oracle Cloud Infrastructure (OCI) 2025 — Data Science Professional
-- Google Data Analytics Professional Certificate — Coursera
-- EY Techathon (National Level) — Qualified Round 1 among 183,253+ teams
-
-## Currently looking for
-
-SDE and AI/ML internship opportunities where I can contribute to real-world software and AI projects, learn from engineering teams and grow as a developer.
-
-## Connect with me
-
-- **Email:** [chavanshrushti41@gmail.com](mailto:chavanshrushti41@gmail.com)
-- **LinkedIn:** [Shrushti Chavan](https://linkedin.com/in/shrushti-chavan-1b0729336)
-- **GitHub:** [@Shrushti77](https://github.com/Shrushti77)
+</div>
 
 ---
 
-Thanks for visiting my profile!
+## ✨ What I'm into
+
+I'm curious about the space where **software engineering meets intelligent systems**. I enjoy building things that solve a real problem — whether that's making research papers easier to explore, spotting suspicious transactions, or turning data into useful insights.
+
+Currently exploring **SDE, Generative AI and AI/ML** — and always learning by building.
+
+## 🚀 Things I've been building
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📚 DocuLens
+**Ask your documents better questions.**
+
+A multimodal PDF research assistant that brings together semantic and keyword search to help explore documents — including tables and charts.
+
+**Python · FastAPI · FAISS · BM25 · RAG**
+
+[Explore DocuLens →](https://github.com/Shrushti77/DocuLens)
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ FraudShield
+**A closer look at suspicious transactions.**
+
+An ML-powered fraud-risk detection app using XGBoost, served through FastAPI with an interface to submit transactions and inspect predictions.
+
+**Python · XGBoost · FastAPI**
+
+[Explore FraudShield →](https://github.com/Shrushti77/FraudShield)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚡ EV Adoption Forecasting
+**Finding patterns in the shift to electric.**
+
+A forecasting project exploring EV adoption across Washington State counties, with an interactive dashboard to compare regional trends.
+
+**Python · Pandas · Scikit-learn · Streamlit**
+
+[Explore project →](https://github.com/Shrushti77/EV_Charging_Pred)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔐 Offline UPI Transaction System
+**Payments, even without the usual connection.**
+
+A simulated offline payment system exploring secure transaction exchange and settlement in a mesh environment.
+
+**Java · Spring Boot**
+
+[Explore project →](https://github.com/Shrushti77/Offline-UPI-Transaction-System)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>🧪 More experiments and builds</strong></summary>
+
+- **HireReady** — an interview preparation platform that uses a resume and job description to generate questions, identify skill gaps and create a preparation roadmap.  
+  React · Node.js · Express · MongoDB · Gemini API
+
+- **Drug Repurposing AI for Emerging Diseases** — an in-progress multi-agent, RAG-based decision-support project exploring potential drug repurposing candidates with evidence from biomedical sources.  
+  Python · Streamlit · Gemini API · Multi-Agent Systems · RAG
+
+- **Agentic Career Counsellor** — [View repository](https://github.com/Shrushti77/Agentic_career_consellor)
+
+- **Learnmate AI** — [View repository](https://github.com/Shrushti77/Learnmate_AI_Project)
+
+</details>
+
+## 🧰 My toolbox
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+</div>
+
+## 🌱 A little about my journey
+
+- 🎓 Studying Computer Science & Engineering (Data Science), graduating in 2027.
+- 🤖 Worked on an assistive computer-vision project during the Infosys Springboard Virtual Internship.
+- 🌍 Explored EV adoption forecasting through the Edunet Foundation × AICTE Skills4Future × Shell India internship.
+- 🏅 EY Techathon — qualified Round 1 in a national-level competition.
+- 📜 Oracle Cloud Infrastructure Data Science Professional · Google Data Analytics Professional Certificate.
+
+## 🤝 What’s next?
+
+I'm looking for opportunities to contribute, learn from other builders and work on meaningful products — especially in **Software Development and AI/ML**.
+
+If something here interests you, I'd love to connect!
+
+<div align="center">
+
+### Thanks for stopping by ✨
+
+*Build. Learn. Improve. Repeat.*
+
+</div>
