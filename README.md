@@ -52,19 +52,7 @@ A machine-learning fraud detection application built around XGBoost. It turns tr
 <tr>
 <td width="50%" valign="top">
 
-### 03 / EV Adoption Forecasting
-**Turning regional data into a forward view.**
-
-A forecasting project exploring EV adoption growth across Washington State counties, with an interactive dashboard for comparing regional trends.
-
-**Pandas · NumPy · Scikit-learn · Streamlit**
-
-[OPEN PROJECT ↗](https://github.com/Shrushti77/EV_Charging_Pred)
-
-</td>
-<td width="50%" valign="top">
-
-### 04 / Offline UPI Transaction System
+### 03 / Offline UPI Transaction System
 **Designing for the moment the network disappears.**
 
 A simulated offline payment system exploring secure transaction exchange and settlement in a mesh environment.
@@ -72,6 +60,18 @@ A simulated offline payment system exploring secure transaction exchange and set
 **Java · Spring Boot**
 
 [OPEN PROJECT ↗](https://github.com/Shrushti77/Offline-UPI-Transaction-System)
+
+</td>
+<td width="50%" valign="top">
+
+### 04 / EV Adoption Forecasting
+**Turning regional data into a forward view.**
+
+A forecasting project exploring EV adoption growth across Washington State counties, with an interactive dashboard for comparing regional trends.
+
+**Pandas · NumPy · Scikit-learn · Streamlit**
+
+[OPEN PROJECT ↗](https://github.com/Shrushti77/EV_Charging_Pred)
 
 </td>
 </tr>
@@ -94,6 +94,9 @@ An AI-assisted career guidance project.
 **[Learnmate AI](https://github.com/Shrushti77/Learnmate_AI_Project)**  
 An AI-focused learning project.
 
+**[DSA & LeetCode](https://github.com/Shrushti77/DSA-LeetCode)**  
+A practice log for strengthening problem-solving and data structures fundamentals.
+
 </details>
 
 ---
@@ -115,6 +118,7 @@ An AI-focused learning project.
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
 </div>
 
