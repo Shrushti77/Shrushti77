@@ -25,11 +25,11 @@ I’m a computer science student who likes to understand the *why* behind a syst
 ### 01 / DocuLens
 **Give your documents a second voice.**
 
-Research PDFs can hold more than plain text. DocuLens brings together document parsing, visual understanding and hybrid retrieval to make information across pages, tables and charts easier to explore.
+A PDF research workspace with three workflows: ask questions and inspect page-linked evidence, extract reviewable facts for CSV export, and compare two PDFs through page-attributed text changes. Its pipeline combines LlamaParse/PyMuPDF document processing, optional Gemini page-level visual analysis, MiniLM embeddings, FAISS and BM25 hybrid retrieval, and Groq answer generation.
 
-<img src="https://raw.githubusercontent.com/Shrushti77/DocuLens/main/docs/screenshots/09-workspace-ready-1440.png" alt="DocuLens workspace" width="100%"/>
+<img src="https://raw.githubusercontent.com/Shrushti77/DocuLens/main/docs/screenshots/30-workspace-desktop-after.png" alt="DocuLens current workspace" width="100%"/>
 
-**RAG · FAISS · BM25 · FastAPI · React**
+**Multimodal RAG · FAISS · BM25 · FastAPI · React · PDF.js**
 
 [OPEN PROJECT ↗](https://github.com/Shrushti77/DocuLens)
 
